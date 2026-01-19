@@ -1,0 +1,10 @@
+build/
+weather.db
+*.csv
+__pycache__/
+.vscode/
+.idea/
+*.o
+*.d
+*.exe
+weather_logger
